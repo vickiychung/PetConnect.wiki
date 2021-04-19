@@ -26,8 +26,8 @@
 - Search bar on top
 - Search by text (username, etc.) instead of filtering
 
-## Bonus 2: Google Map API
-- For "find pets near you", "shelter"
-
-## Bonus 3: Messages and Posts
+## Bonus 2: Messages and Posts
 - Message other pets
+
+## Bonus 3: Google Map API
+- For "find pets near you", "shelter"
