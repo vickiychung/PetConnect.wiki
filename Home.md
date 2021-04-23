@@ -1,4 +1,5 @@
 Welcome to the PetConnect wiki!
+[Live App](https://pet-connect-app.herokuapp.com/#/login)
 
 ## Project Proposal
 * [Background and Overview](https://github.com/vickiychung/PetConnect/wiki/Background-and-Overview)
