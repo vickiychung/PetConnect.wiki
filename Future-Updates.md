@@ -2,9 +2,13 @@
 
 - **Remove logger**
 
+- **Fix console log errors (simple bar)**
+
 - **Hover effect for left side of the book**
 
 - **Highlight bookmark that is selected**
+
+- **Fix CSS responsiveness**
 
 - **Edit names**
 
@@ -12,6 +16,8 @@
 
 
 ### Ideas for the future
+
+- Heroku dyno configuration
 
 - Edit pet photos
 
