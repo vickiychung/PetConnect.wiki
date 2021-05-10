@@ -10,3 +10,4 @@
 10. Edit user account
 11. Display owner's additional details when connected
 12. More pet photos? (in addition to profile photo)
+13. Update README
