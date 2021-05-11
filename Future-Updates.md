@@ -1,6 +1,6 @@
 ### Before May 11th
 
-- **Remove logger**
+- **~~Remove logger~~**
 
 - **Fix console log errors (simple bar)**
 
