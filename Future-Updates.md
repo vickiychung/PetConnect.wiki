@@ -4,15 +4,15 @@
 
 - **Fix console log errors (simple bar)**
 
-- **Hover effect for left side of the book**
+- **~~Hover effect for left side of the book~~**
 
-- **Highlight bookmark that is selected**
+- **~~Highlight bookmark that is selected~~**
 
 - **Fix CSS responsiveness**
 
-- **Edit names**
+- **~~Edit names~~**
 
-- **Update README**
+- **~~Update README~~**
 
 
 ### Ideas for the future
