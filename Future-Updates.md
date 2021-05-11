@@ -27,7 +27,7 @@
 
 - Preventing user to access other people's pets
 
-- Search pets by owner's email
+- Search pets by owner's email (other species?)
 
 - Pet Finder API (shelter show page?)
 
